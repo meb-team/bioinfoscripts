@@ -4,6 +4,7 @@
 .~lock*
 __MACOSX
 .vscode
+temp/
 
 ## SnakeMake
 .snakemake/
@@ -12,11 +13,10 @@ __MACOSX
 .Rhistory
 .Rprofile
 .RData
-renv.lock
 renv/
 *.Rproj
 .Rproj.user/
-
+.here
 
 
 ## Python
