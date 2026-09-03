@@ -6,8 +6,10 @@ __MACOSX
 .vscode
 temp/
 
-## SnakeMake
+## Pipelines
 .snakemake/
+.nextflow/
+.nextflow.log*
 
 ## R an Renv
 .Rhistory
