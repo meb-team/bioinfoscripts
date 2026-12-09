@@ -1,4 +1,4 @@
-# Collection of general scripts and files for bioinformatics
+# Collection of general scripts and files for bioinformatics and daily life
 
 ## Ideas to implement
 
@@ -7,6 +7,9 @@ external libraries like _BioPython_. This means write a sequence parser, test
 the exact presence of identifier, and explicily tell the which sequence were
 removed. Default will be an output in the STDOUT and information in the
 STDERR. A file and logfile and be used too.
+
+For `generate_ICS_file.py`, enhanced the _reminder_ options with multiple
+reminders and add the possibility to set it with hours.
 
 ## Dotfiles
 
@@ -86,9 +89,13 @@ Here is a list of scripts used for different task. Note that the library
 
 ### Other purposes
 
-- `generate_ICS_file.py`: aims to generate an _ICalendar_ (_ICS_) file with a
-  collection of events, based on dates written in a text file. There is no may to change
-  the name of the event, nor the schedule (8am - noon). Also generate a reminder 48h before **WIP**
+- `generate_ICS_file.py`: aims to generate an _ICalendar_ (_ICS_) for many events,
+  with the following info as input in **a CSV file**:
+    - date
+    - time (start, end)
+    - event name
+    - place
+    - reminder : not mandatory, within the hour before the event only.
 - `random_dna_sequence.py`: generate a random DNA sequence, 1000 nt by default,
   the sequence name is the _SHA256_ digest of the sequence.
 
