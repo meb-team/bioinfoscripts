@@ -21,7 +21,7 @@ def _validate_date(date_text, dateformat="%Y-%m-%d"):
         datetime.strptime(date_text, dateformat)
     except ValueError as e:
         raise ValueError("Incorrect date format, should be YYYY-MM-DD, "
-                         "got value {date_text}\n") from e
+                         f"got value {date_text}\n") from e
     return True
 
 
