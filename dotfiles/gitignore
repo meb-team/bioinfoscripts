@@ -10,11 +10,13 @@ temp/
 .snakemake/
 .nextflow/
 .nextflow.log*
+work/
 
 ## R an Renv
 .Rhistory
 .Rprofile
 .RData
+#renv.lock # This is the file that contains the versions, So we MUST commit it!
 renv/
 *.Rproj
 .Rproj.user/
@@ -25,4 +27,3 @@ renv/
 __pycache__/
 .ipynb_checkpoints/
 *.py[cod]
-
